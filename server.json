@@ -1,0 +1,13 @@
+{
+  "name": "budget-guard-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency stdio MCP server for fail-closed, exact-Decimal LLM spend governance.",
+  "repository": "https://github.com/vinailead/budget-guard-mcp",
+  "license": "MIT",
+  "transport": "stdio",
+  "command": "python3",
+  "args": ["mcp_server.py"],
+  "env": {
+    "BUDGET_CAP_USD": "Required positive USD cap (fails closed at 0 or unset)"
+  }
+}

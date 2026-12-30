@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "budget-guard-mcp"
+version = "0.1.0"
+description = "Zero-dependency stdio MCP server for fail-closed, exact-Decimal LLM spend governance."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+budget-guard-mcp = "mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["budget_guard", "mcp_server"]
