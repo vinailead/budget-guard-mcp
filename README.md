@@ -1,5 +1,7 @@
 # budget-guard-mcp
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/vinailead/budget-guard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vinailead/budget-guard-mcp)
+
 Zero-dependency Python library and stdio **MCP server** for fail-closed, exact-`Decimal` LLM spend governance.
 
 ## Why
